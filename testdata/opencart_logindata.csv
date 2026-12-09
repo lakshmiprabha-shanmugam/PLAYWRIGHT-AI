@@ -1,0 +1,6 @@
+testName,email,password,expected
+Valid login,pwai.valid.1796859058517@example.com,Pw1796859058517!v,success
+Invalid password,pwai.badpass.1796859058517@example.com,wrong@123,failure
+Invalid email,invaliduser@xyz.com,test@123,failure
+Invalid email and password,invaliduser@xyz.com,wrong@123,failure
+Empty email and password,,,failure

@@ -1,0 +1,32 @@
+[
+  {
+    "testName": "Valid login",
+    "email": "pwai.valid.1796859058517@example.com",
+    "password": "Pw1796859058517!v",
+    "expected": "success"
+  },
+  {
+    "testName": "Invalid password",
+    "email": "pwai.badpass.1796859058517@example.com",
+    "password": "wrong@123",
+    "expected": "failure"
+  },
+  {
+    "testName": "Invalid email",
+    "email": "invaliduser@xyz.com",
+    "password": "test@123",
+    "expected": "failure"
+  },
+  {
+    "testName": "Invalid email and password",
+    "email": "invaliduser@xyz.com",
+    "password": "wrong@123",
+    "expected": "failure"
+  },
+  {
+    "testName": "Empty email and password",
+    "email": "",
+    "password": "",
+    "expected": "failure"
+  }
+]
