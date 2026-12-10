@@ -13,3 +13,5 @@ node_modules/
 !/reports/.gitkeep
 /allure-results/
 /allure-report/
+
+custom-report/
